@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "Chaos game + multifractal cross-correlation gene prioritization"
+abstract: >-
+  Reference implementation of an alignment-free gene-prioritization method that
+  combines Chaos Game Representation (CGR/fCGR) with two-dimensional multifractal
+  detrended cross-correlation analysis (2D MF-X-DFA).
+type: software
+authors:
+  - family-names: Thippana
+    given-names: Mallikarjuna
+repository-code: "https://github.com/arjunbioinfo/cgr-mfxdfa-gene-prioritization"
+license: MIT
+keywords:
+  - bioinformatics
+  - chaos-game-representation
+  - multifractal
+  - gene-prioritization
+  - cross-correlation
+preferred-citation:
+  type: article
+  title: "Prioritizing cervical cancer candidate genes using chaos game and fractal-based time series approach"
+  authors:
+    - family-names: Mallikarjuna
+      given-names: T.
+    - family-names: Thummadi
+      given-names: N. B.
+    - family-names: Vindal
+      given-names: Vaibhav
+    - family-names: Manimaran
+      given-names: P.
+  journal: "Theory in Biosciences"
+  volume: 143
+  start: 183
+  end: 193
+  year: 2024
+  doi: "10.1007/s12064-024-00418-3"
