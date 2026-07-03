@@ -4,6 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.8%2B-blue.svg)](https://www.python.org/)
 [![Paper DOI](https://img.shields.io/badge/paper-10.1007%2Fs12064--024--00418--3-blue.svg)](https://doi.org/10.1007/s12064-024-00418-3)
+[![Software DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21167708.svg)](https://doi.org/10.5281/zenodo.21167708)
 
 Reference implementation of the alignment-free gene-prioritization method from:
 
